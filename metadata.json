@@ -1,0 +1,6 @@
+{
+  "name": "Lumina: Quantum Clicker",
+  "description": "超オシャレなネオンサイバー・クォンタム・クリッカーゲーム。粒子エフェクト、アクティブスキル、転生（アセンション）システム、サウンドシンセサイザー搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
